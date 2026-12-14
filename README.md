@@ -37,13 +37,13 @@ I care about systems that stay up and support that actually closes the loop with
 
 ### 📜 Certifications
 
-Nutanix Certified Associate (NCA) · Huawei HCIA · Huawei Pre-Sales
+Fortinet NSE 1–4 · Nutanix Certified Associate (NCA) · Huawei HCIA · Huawei Pre-Sales
 
 ---
 
 ### 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[LinkedIn](https://www.linkedin.com/in/ahmedalihilal/)
 
 > Everything published here is written from scratch for lab and community use.
 > No employer code, configuration or data is included.
